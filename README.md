@@ -5,4 +5,6 @@ I'm Rezan, a full stack engineer in Istanbul. I build AI products from start to 
 - **[Order workflow](https://github.com/rezanicgil/event-driven-microservices-nestjs)** processes an order once, even when RabbitMQ delivers a message six times.
 - **[Chain Master](https://apps.apple.com/us/app/chain-master-domino-topple/id6842632544)** is my domino puzzle on the App Store.
 
+I use AI tools when I write code, and I check the result with tests.
+
 I'm looking for a full stack or backend role. [CV](https://www.rezan.dev/cv/Rezan-Icgil-en.pdf) · [LinkedIn](https://www.linkedin.com/in/rezanicgil/)
